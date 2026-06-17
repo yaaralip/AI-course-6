@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "noamayar — AI Agents That Work While You Sleep",
+    "product": "noamayar",
+    "fps": 30,
+    "width": 1280,
+    "height": 720,
+    "aesthetic": "modern corporate, deep-blue palette with cyan accents",
+    "language": "en",
+    "version": "1.0.0"
+  },
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "act": "opening",
+      "type": "title",
+      "duration": 9.0,
+      "title": "Your inbox is a battlefield.",
+      "subtitle": "Your calendar, a maze. Your feedback queue, endless.",
+      "bg": ["#06122e", "#0a1f44"],
+      "accent": "#4da3ff",
+      "anim": "slide_in",
+      "motif": "storm",
+      "narration": "Every day, your inbox overflows. Meetings pile up. Feedback never stops.",
+      "sfx": [{"name": "whoosh", "at": 0.0}, {"name": "rumble", "at": 4.0}]
+    },
+    {
+      "id": "s2_problem",
+      "act": "problem",
+      "type": "statement",
+      "duration": 9.5,
+      "title": "Knowledge work is drowning in busywork.",
+      "subtitle": "Hours lost every day to email, scheduling, and triage.",
+      "bg": ["#0a1f44", "#10294f"],
+      "accent": "#ff6b6b",
+      "anim": "fade_up",
+      "motif": "overload",
+      "narration": "Knowledge workers lose hours every day to email, scheduling, and triage. Work that drains focus and never ends.",
+      "sfx": [{"name": "tick", "at": 0.2}]
+    },
+    {
+      "id": "s3_reveal",
+      "act": "resolution",
+      "type": "brand",
+      "duration": 8.5,
+      "title": "noamayar",
+      "subtitle": "A crew of AI agents that turns intent into action.",
+      "bg": ["#05204a", "#0b3a7a"],
+      "accent": "#5ce1e6",
+      "anim": "logo_pop",
+      "motif": "spark",
+      "narration": "Meet noamayar. A crew of AI agents that turns intent into action, while you focus on what matters.",
+      "sfx": [{"name": "whoosh", "at": 0.0}, {"name": "chime", "at": 1.0}]
+    },
+    {
+      "id": "s4_translate",
+      "act": "feature",
+      "type": "feature",
+      "duration": 9.8,
+      "title": "Speak once. Reach everyone.",
+      "subtitle": "Translation chain  ·  EN → FR → HE → EN  ·  meaning-drift measured",
+      "bg": ["#0a1f44", "#123a6b"],
+      "accent": "#5ce1e6",
+      "anim": "slide_in",
+      "motif": "chain",
+      "narration": "Speak once, reach everyone. The translation chain carries your message across languages and measures the meaning lost.",
+      "sfx": [{"name": "whoosh", "at": 0.0}, {"name": "blip", "at": 3.5}]
+    },
+    {
+      "id": "s5_schedule",
+      "act": "feature",
+      "type": "feature",
+      "duration": 10.0,
+      "title": "Your calendar, on autopilot.",
+      "subtitle": "Scheduling agent  ·  Gmail → Calendar  ·  books or politely declines",
+      "bg": ["#0a1f44", "#103257"],
+      "accent": "#9b8cff",
+      "anim": "fade_up",
+      "motif": "calendar",
+      "narration": "Your calendar, on autopilot. The scheduling agent reads requests, checks availability, and books, or declines.",
+      "sfx": [{"name": "whoosh", "at": 0.0}, {"name": "ding", "at": 4.5}]
+    },
+    {
+      "id": "s6_crew",
+      "act": "feature",
+      "type": "feature",
+      "duration": 9.0,
+      "title": "An entire support team in one command.",
+      "subtitle": "Triage crew  ·  CrewAI  ·  sorts, scores, and escalates overnight",
+      "bg": ["#0a1f44", "#0f2d52"],
+      "accent": "#4da3ff",
+      "anim": "slide_in",
+      "motif": "crew",
+      "narration": "An entire support team in a single command. The triage crew sorts, scores, and escalates feedback overnight.",
+      "sfx": [{"name": "whoosh", "at": 0.0}, {"name": "blip", "at": 3.0}]
+    },
+    {
+      "id": "s7_cta",
+      "act": "close",
+      "type": "cta",
+      "duration": 7.5,
+      "title": "noamayar",
+      "subtitle": "From intent to impact. Built by managers of machines.",
+      "bg": ["#05204a", "#0a1f44"],
+      "accent": "#5ce1e6",
+      "anim": "fade_out",
+      "motif": "spark",
+      "narration": "noamayar. From intent to impact. Built by managers of machines.",
+      "sfx": [{"name": "chime", "at": 0.3}, {"name": "rise", "at": 4.0}]
+    }
+  ]
+}

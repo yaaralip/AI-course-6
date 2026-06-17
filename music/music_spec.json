@@ -1,0 +1,25 @@
+{
+  "title": "Intent to Impact (noamayar theme)",
+  "style": "uplifting corporate-tech, cinematic synth-pop, motivational",
+  "bpm": 120,
+  "key": "C major",
+  "time_signature": "4/4",
+  "duration_hint_sec": 60,
+  "mood": ["confident", "hopeful", "driving", "modern"],
+  "energy_curve": "build from calm pad (problem) to bright arpeggio + drums (reveal/features) to a final swell (CTA)",
+  "instruments": {
+    "pad": {"role": "harmonic bed", "wave": "sine+saw", "octave": 3},
+    "bass": {"role": "root pulse on beat", "wave": "triangle", "octave": 2},
+    "lead": {"role": "melodic hook / arpeggio", "wave": "square-ish", "octave": 5},
+    "bell": {"role": "accent on brand reveal", "wave": "fm-bell", "octave": 6}
+  },
+  "chord_progression": [
+    {"bars": 2, "chord": "C",  "notes": ["C3", "E3", "G3"]},
+    {"bars": 2, "chord": "G",  "notes": ["G2", "B2", "D3"]},
+    {"bars": 2, "chord": "Am", "notes": ["A2", "C3", "E3"]},
+    {"bars": 2, "chord": "F",  "notes": ["F2", "A2", "C3"]}
+  ],
+  "hook_motif_semitones": [0, 4, 7, 12, 7, 4],
+  "mix": {"pad_gain": 0.18, "bass_gain": 0.22, "lead_gain": 0.16, "bell_gain": 0.25, "master_target_dbfs": -1.5},
+  "production_note": "Fully synthesized in Python (numpy) from this spec by src/audio.py — additive/subtractive synthesis with ADSR envelopes. No external music service used; see README 'How the soundtrack was produced'."
+}

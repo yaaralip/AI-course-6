@@ -1,0 +1,8 @@
+scene,title_contrast,title_pass_AA,subtitle_contrast,subtitle_pass_AA,accent
+s1_hook,15.71,True,8.0,True,#4da3ff
+s2_problem,13.84,True,7.05,True,#ff6b6b
+s3_reveal,12.11,True,6.17,True,#5ce1e6
+s4_translate,12.4,True,6.32,True,#5ce1e6
+s5_schedule,13.17,True,6.71,True,#9b8cff
+s6_crew,13.56,True,6.91,True,#4da3ff
+s7_cta,14.53,True,7.4,True,#5ce1e6

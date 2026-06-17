@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Node (Remotion)
+remotion/node_modules/
+remotion/out/
+
+# Regenerable intermediate audio stems (the final MP4 + waveform PNG are committed).
+# Recreate with `python -m src.cli audio` or `python -m src.cli render`.
+output/stems/
+
+# OS
+.DS_Store
+Thumbs.db

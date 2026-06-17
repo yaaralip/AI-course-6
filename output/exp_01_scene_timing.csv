@@ -1,0 +1,8 @@
+scene,words,narration_s,scene_s,headroom_s,fits
+s1_hook,11,7.44,9.0,1.16,True
+s2_problem,18,8.64,9.5,0.46,True
+s3_reveal,18,7.69,8.5,0.41,True
+s4_translate,17,8.47,9.8,0.93,True
+s5_schedule,15,8.99,10.0,0.61,True
+s6_crew,17,8.05,9.0,0.55,True
+s7_cta,10,6.33,7.5,0.77,True

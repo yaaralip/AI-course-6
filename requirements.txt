@@ -1,0 +1,12 @@
+# Pure-Python render pipeline — no Node, no system ffmpeg required.
+# (ffmpeg ships inside imageio-ffmpeg; voice dubbing uses Windows SAPI5 via pywin32.)
+numpy>=1.26
+Pillow>=10.0
+scipy>=1.11
+matplotlib>=3.8
+imageio-ffmpeg>=0.5
+pywin32>=306 ; sys_platform == "win32"
+
+# Dev / verification
+pytest>=8.0
+pytest-cov>=5.0

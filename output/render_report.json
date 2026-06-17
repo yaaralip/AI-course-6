@@ -1,0 +1,70 @@
+{
+  "mp4": "C:\\Users\\Yaara\\Desktop\\AI-course-6\\output\\noamayar_promo.mp4",
+  "size_bytes": 4350861,
+  "size_mb": 4.35,
+  "duration_s": 63.3,
+  "frames": 1899,
+  "fps": 30,
+  "resolution": "1280x720",
+  "render_seconds": 73.3,
+  "render_fps": 25.9,
+  "voice": "Microsoft Zira Desktop",
+  "narration": [
+    {
+      "scene": "s1_hook",
+      "scene_duration": 9.0,
+      "narration_duration": 7.44,
+      "fits": true,
+      "headroom": 1.16,
+      "words": 11
+    },
+    {
+      "scene": "s2_problem",
+      "scene_duration": 9.5,
+      "narration_duration": 8.64,
+      "fits": true,
+      "headroom": 0.46,
+      "words": 18
+    },
+    {
+      "scene": "s3_reveal",
+      "scene_duration": 8.5,
+      "narration_duration": 7.69,
+      "fits": true,
+      "headroom": 0.41,
+      "words": 18
+    },
+    {
+      "scene": "s4_translate",
+      "scene_duration": 9.8,
+      "narration_duration": 8.47,
+      "fits": true,
+      "headroom": 0.93,
+      "words": 17
+    },
+    {
+      "scene": "s5_schedule",
+      "scene_duration": 10.0,
+      "narration_duration": 8.99,
+      "fits": true,
+      "headroom": 0.61,
+      "words": 15
+    },
+    {
+      "scene": "s6_crew",
+      "scene_duration": 9.0,
+      "narration_duration": 8.05,
+      "fits": true,
+      "headroom": 0.55,
+      "words": 17
+    },
+    {
+      "scene": "s7_cta",
+      "scene_duration": 7.5,
+      "narration_duration": 6.33,
+      "fits": true,
+      "headroom": 0.77,
+      "words": 10
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+Title: noamayar — AI Agents That Work While You Sleep
+Credit: A 60-second product promo
+Author: noamayar (Yaara Lipshitz & Noa Steinberg)
+Source: BIU AI-Agents · EX06 · Vibe Coding multimedia
+Draft date: 2026-06-17
+Notes: Runtime ~63s · 1280x720 · 30fps · modern-corporate, deep-blue palette with cyan accents. Each scene below maps 1:1 to an object in screenplay/scenes.json (the single source of truth). NARRATOR lines are the voice-over dubbed offline with SAPI5 (Microsoft Zira).
+
+====
+
+.S1 — HOOK
+
+Deep navy field. Cool light leaks across a diagonal gradient. A thin cyan rule snaps in above the words, which slide in from the left.
+
+TITLE CARD
+Your inbox is a battlefield.
+Your calendar, a maze. Your feedback queue, endless.
+
+NARRATOR (V.O.)
+Every day, your inbox overflows. Meetings pile up. Feedback never stops.
+
+SOUND: whoosh on the cut; a low rumble swells underneath at 0:04.
+
+
+.S2 — PROBLEM
+
+Faint vertical streaks drift past, like a storm of unread messages. The text fades up from below.
+
+TITLE CARD
+Knowledge work is drowning in busywork.
+Hours lost every day to email, scheduling, and triage.
+
+NARRATOR (V.O.)
+Knowledge workers lose hours every day to email, scheduling, and triage. Work that drains focus and never ends.
+
+SOUND: a single tick, like a clock.
+
+
+.S3 — REVEAL
+
+A cyan ring expands from the center. The brand name pops up with a soft overshoot, haloed by radiating particles.
+
+TITLE CARD
+noamayar
+A crew of AI agents that turns intent into action.
+
+NARRATOR (V.O.)
+Meet noamayar. A crew of AI agents that turns intent into action, while you focus on what matters.
+
+SOUND: whoosh into a bright chime as the logo lands; the arpeggio lead enters.
+
+
+.S4 — FEATURE / TRANSLATION
+
+Linked nodes pulse along the lower third, a chain passing a signal hand to hand.
+
+TITLE CARD
+Speak once. Reach everyone.
+Translation chain · EN → FR → HE → EN · meaning-drift measured
+
+NARRATOR (V.O.)
+Speak once, reach everyone. The translation chain carries your message across languages and measures the meaning lost.
+
+SOUND: whoosh in; a blip as the chain completes.
+
+
+.S5 — FEATURE / SCHEDULER
+
+A calendar grid lights one cell at a time. The text fades up.
+
+TITLE CARD
+Your calendar, on autopilot.
+Scheduling agent · Gmail → Calendar · books or politely declines
+
+NARRATOR (V.O.)
+Your calendar, on autopilot. The scheduling agent reads requests, checks availability, and books, or declines.
+
+SOUND: whoosh in; a confirming ding as a slot is booked.
+
+
+.S6 — FEATURE / CREW
+
+Five satellites orbit a bright core — a team moving as one.
+
+TITLE CARD
+An entire support team in one command.
+Triage crew · CrewAI · sorts, scores, and escalates overnight
+
+NARRATOR (V.O.)
+An entire support team in a single command. The triage crew sorts, scores, and escalates feedback overnight.
+
+SOUND: whoosh in; a blip on the escalation beat.
+
+
+.S7 — CALL TO ACTION
+
+Back to the calm reveal palette. Particles settle. Everything fades gently to navy.
+
+TITLE CARD
+noamayar
+From intent to impact. Built by managers of machines.
+
+NARRATOR (V.O.)
+noamayar. From intent to impact. Built by managers of machines.
+
+SOUND: a final chime at 0:00.3, then a rising swell as the music lifts and fades.
+
+> FADE OUT. <

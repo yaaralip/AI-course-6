@@ -1,0 +1,21 @@
+{
+  "name": "noamayar-remotion",
+  "version": "1.0.0",
+  "description": "Remotion (React) renderer for the noamayar promo — reads the shared screenplay/scenes.json. EX06 / BIU AI-Agents.",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render noamayar-promo out/noamayar_promo.mp4",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "typescript": "^5.4.0"
+  }
+}
